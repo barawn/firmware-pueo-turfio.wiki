@@ -12,3 +12,5 @@ Reprogramming/reloading consists of 2 steps.
 ```
 >>> hsk.send(turfio_id, 'eReloadFirmware', data = [0,0,0,0])
 ```
+
+Note that the TURFIO will not send a response packet because the firmware reloads.
